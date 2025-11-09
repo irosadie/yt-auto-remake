@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Environment variables
+.env
+
+# Downloads
+downloads/assets/*
+downloads/audios/*
+!downloads/assets/.gitkeep
+!downloads/audios/.gitkeep
+
+# Outputs
+outputs/*
+!outputs/.gitkeep
+
+# Cookies
+cookies/*
+!cookies/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

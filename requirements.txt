@@ -1,0 +1,9 @@
+yt-dlp>=2024.7.1
+moviepy>=1.0.3
+requests>=2.32.3
+tqdm>=4.66.5
+python-dotenv>=1.0.1
+librosa>=0.10.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+spacy>=3.7.0
